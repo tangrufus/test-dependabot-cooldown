@@ -4,6 +4,7 @@
   "type": "project",
   "require": {
     "php": "^8.5",
+    "composer/installers": "2.4.0",
     "wp-plugin/wordpress-seo": "^29.0"
   },
   "repositories": [
@@ -16,7 +17,10 @@
   "config": {
     "policy": {
        "cooldown": {
-         "period": "7 days"
+         "period": "7 days",
+         "ignore": {
+            "composer/installers": "test"
+          }
        }
      },
     "sort-packages": true,
