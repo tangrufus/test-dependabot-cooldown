@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7d08f6d5c235712be09847911bf21b29",
+    "content-hash": "c63c74bbb25017f321320c53e324a1dc",
     "packages": [
         {
             "name": "composer/installers",
@@ -145,20 +145,19 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T08:57:49+00:00",
-            "published-time": "2026-12-14T08:58:49+00:00"
+            "time": "2026-12-14T08:57:49+00:00"
         },
         {
             "name": "wp-plugin/wordpress-seo",
-            "version": "29.0",
+            "version": "29.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wordpress-seo/",
-                "reference": "tags/29.0"
+                "reference": "tags/29.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wordpress-seo.29.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/wordpress-seo.29.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -177,8 +176,7 @@
                 "issues": "https://wordpress.org/support/plugin/wordpress-seo",
                 "source": "https://plugins.svn.wordpress.org/wordpress-seo"
             },
-            "time": "2026-12-02T06:20:43+00:00",
-            "published-time": "2026-12-02T06:20:43+00:00"
+            "time": "2026-12-14T08:55:35+00:00"
         }
     ],
     "packages-dev": [],
@@ -191,5 +189,5 @@
         "php": "^8.5"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
