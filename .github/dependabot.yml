@@ -6,7 +6,7 @@ updates:
     schedule:
       interval: daily
     cooldown:
-      default-days: 3
+      default-days: 0
 
   - package-ecosystem: gomod
     directory: /
@@ -31,4 +31,3 @@ updates:
         group-by: dependency-name
         exclude-patterns:
           - typisttech/.github/**/*
-
