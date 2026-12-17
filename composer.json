@@ -1,84 +1,27 @@
 {
   "name": "typisttech/php-matrix",
-  "description": "List PHP versions that satisfy the required PHP constraint in composer.json.",
   "license": "MIT",
   "type": "project",
-  "keywords": [
-    "cli",
-    "composer",
-    "php",
-    "version"
-  ],
-  "authors": [
-    {
-      "name": "Typist Tech",
-      "homepage": "https://typist.tech"
-    },
-    {
-      "name": "Tang Rufus",
-      "email": "tangrufus@gmail.com",
-      "homepage": "https://tangrufus.com",
-      "role": "Developer"
-    }
-  ],
-  "homepage": "https://github.com/typisttech/php-matrix",
-  "support": {
-    "issues": "https://github.com/typisttech/php-matrix/issues",
-    "source": "https://github.com/typisttech/php-matrix",
-    "security": "https://github.com/typisttech/php-matrix/security"
-  },
   "require": {
     "php": "^8.5",
-    "composer-runtime-api": "^2.2",
-    "composer/semver": "^3.4",
-    "guzzlehttp/guzzle": "^8.0",
-    "symfony/console": "^8.1",
-    "symfony/polyfill-iconv": "^1.33"
+    "wp-plugin/wordpress-seo": "^29.0"
   },
-  "require-dev": {
-    "laravel/pao": "^1.1",
-    "mockery/mockery": "^1.6",
-    "pestphp/pest": "^5.3",
-    "pestphp/pest-plugin-phpstan": "^5.2",
-    "phpstan/extension-installer": "^1.4",
-    "phpstan/phpstan": "^2.3",
-    "phpstan/phpstan-deprecation-rules": "^2.0",
-    "phpstan/phpstan-mockery": "^2.0",
-    "phpstan/phpstan-strict-rules": "^2.0",
-    "phpstan/phpstan-symfony": "^2.0"
-  },
-  "replace": {
-    "symfony/polyfill-php80": "*",
-    "symfony/polyfill-php82": "*",
-    "symfony/polyfill-php85": "*"
-  },
-  "autoload": {
-    "psr-4": {
-      "TypistTech\\PhpMatrix\\": "src/"
+  "repositories": [
+    {
+      "name": "wp-packages",
+      "type": "composer",
+      "url": "https://repo.wp-packages.org"
     }
-  },
-  "autoload-dev": {
-    "psr-4": {
-      "Tests\\": "tests/"
-    }
-  },
-  "bin": [
-    "bin/php-matrix"
   ],
   "config": {
-    "allow-plugins": {
-      "pestphp/pest-plugin": true,
-      "phpstan/extension-installer": true
-    },
     "policy": {
        "cooldown": {
-         "period": "3 days"
+         "period": "7 days"
        }
      },
-    "sort-packages": true
-  },
-  "scripts": {
-    "pest": "pest",
-    "phpstan": "phpstan"
+    "sort-packages": true,
+    "allow-plugins": {
+      "composer/installers": false
+    }
   }
 }
